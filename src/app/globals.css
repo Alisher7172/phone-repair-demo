@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric-indigo: #2A3B90;
+  --color-stitch-blue: #3A86FF;
+  --color-hibiscus-pink: #FF4D88;
+  --color-soft-lilac: #EDE9FE;
+  --color-navy-dark: #0F172A;
+
+  --color-background: #F8FAFC;
+  --color-foreground: #0F172A;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #0F172A;
+  --color-primary: #2A3B90;
+  --color-primary-foreground: #FFFFFF;
+  --color-secondary: #EDE9FE;
+  --color-secondary-foreground: #2A3B90;
+  --color-accent: #3A86FF;
+  --color-accent-foreground: #FFFFFF;
+  --color-destructive: #EF4444;
+  --color-destructive-foreground: #FFFFFF;
+  --color-muted: #F1F5F9;
+  --color-muted-foreground: #64748B;
+  --color-border: #E2E8F0;
+  --color-input: #CBD5E1;
+  --color-ring: #3A86FF;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}

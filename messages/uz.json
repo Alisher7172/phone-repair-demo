@@ -1,0 +1,417 @@
+{
+  "common": {
+    "brandName": "VoltFix",
+    "brandTagline": "Smartfon studiyasi va tezkor ta'mirlash",
+    "openMenu": "Navigatsiya menyusini ochish",
+    "closeMenu": "Navigatsiya menyusini yopish",
+    "language": "Til",
+    "cart": "Savatcha",
+    "itemsInCart": "{count, plural, =0 {Savatchada 0 ta mahsulot} =1 {Savatchada 1 ta mahsulot} other {Savatchada # ta mahsulot}}",
+    "account": "Profil",
+    "comingSoon": "Keyingi bosqichda"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "shop": "Aksessuarlar",
+    "repair": "Ta'mirlashga yozilish",
+    "trackRepair": "Holatni tekshirish",
+    "account": "Shaxsiy kabinet",
+    "admin": "Admin CRM",
+    "bookNow": "Yozilish"
+  },
+  "locale": {
+    "en": "EN",
+    "ru": "RU",
+    "uz": "UZ",
+    "enFull": "English",
+    "ruFull": "Русский",
+    "uzFull": "O'zbekcha"
+  },
+  "footer": {
+    "description": "Smartfonlarni aniq ta'mirlash, sifatli ehtiyot qismlar va zamonaviy MagSafe aksessuarlari.",
+    "shopTitle": "Do'kon",
+    "shopLinks": {
+      "cases": "Himoya g'iloflari",
+      "chargers": "GaN quvvatlagichlar va kabellar",
+      "screenProtectors": "Himoya oynalari",
+      "audio": "Audio va MagSafe"
+    },
+    "repairTitle": "Ta'mirlash xizmatlari",
+    "repairLinks": {
+      "book": "Ta'mirlashga yozilish",
+      "track": "Buyurtmani kuzatish",
+      "warranty": "90 kunlik kafolat",
+      "diagnostics": "Bepul diagnostika"
+    },
+    "supportTitle": "Aloqa va studiya",
+    "address": "Amir Temur shoh ko'chasi 142, Tech Plaza, 2B-ofis",
+    "hours": "Du – Sha: 09:00 – 20:00",
+    "phone": "+998 (71) 200-44-55",
+    "copyright": "© {year} VoltFix Studio. Barcha huquqlar himoyalangan.",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari"
+  },
+  "home": {
+    "badge": "45 daqiqalik tezkor ta'mirlash va aksessuarlar",
+    "heroTitle": "Aniq smartfon ta'mirlash va zamonaviy aksessuarlar",
+    "heroSubtitle": "Sertifikatlangan ustalar, 90 kunlik kafolatga ega OEM darajasidagi ehtiyot qismlar hamda saralangan MagSafe g'iloflari va GaN quvvatlagichlari.",
+    "ctaShop": "Aksessuarlarni ko'rish",
+    "ctaRepair": "Ta'mirlashga yozilish",
+    "ctaTrack": "Buyurtmani kuzatish",
+    "trust": {
+      "warrantyTitle": "90 kunlik kafolat",
+      "warrantyDesc": "Har bir ekran, batareya va plata ta'miri to'liq kafolat bilan ta'minlanadi.",
+      "speedTitle": "45 daqiqada tayyor",
+      "speedDesc": "Ko'pgina ekran va batareya almashtirish ishlari siz kutganingizcha bajariladi.",
+      "partsTitle": "OEM sifatli qismlar",
+      "partsDesc": "Zavod sinovidan o'tgan ehtiyot qismlar va asl himoya aksessuarlari."
+    },
+    "quickActions": {
+      "title": "Bugun sizga nima kerak?",
+      "subtitle": "Aksessuarlar katalogiga, interaktiv ta'mirlash ustasiga yoki jonli kuzatuv sahifasiga o'ting.",
+      "shopCardTitle": "Aksessuarlar do'koni",
+      "shopCardDesc": "iPhone, Samsung va Pixel modellari uchun g'ilof, quvvatlagich va oynalarni tanlang.",
+      "repairCardTitle": "Ta'mirlash ustasi",
+      "repairCardDesc": "Qurilmani tanlang, muammoni belgilang, narxni ko'ring va vaqt band qiling.",
+      "trackCardTitle": "Jonli ta'mirlash kuzatuvi",
+      "trackCardDesc": "Diagnostikadan tortib sifat nazorati va topshirishgacha bo'lgan jarayonni kuzating."
+    }
+  },
+  "shop": {
+    "title": "Aksessuarlar katalogi",
+    "subtitle": "Aniq mos keladigan himoya, GaN tez quvvatlagichlar va MagSafe jihozlari.",
+    "resultsCount": "{count, plural, =0 {0 ta mahsulot} =1 {1 ta mahsulot} other {# ta mahsulot}}",
+    "filtersButton": "Filtrlar",
+    "showFilters": "Filtrlarni ko'rsatish",
+    "hideFilters": "Filtrlarni yashirish",
+    "filterTitle": "Saralash parametrlari",
+    "clearAll": "Barchasini tozalash",
+    "deviceSection": "Brend va model",
+    "categorySection": "Kategoriya",
+    "colorSection": "Rang",
+    "priceSection": "Maksimal narx",
+    "upToPrice": "${price} gacha",
+    "inStockOnly": "Faqat mavjudlari",
+    "sortLabel": "Saralash",
+    "sortOptions": {
+      "featured": "Tavsiya etilgan",
+      "price-asc": "Arzonroqdan qimmatga",
+      "price-desc": "Qimmatroqdan arzonga",
+      "rating": "Yuqori reyting",
+      "newest": "Yangilari"
+    },
+    "categories": {
+      "cases": "Himoya g'iloflari",
+      "chargers": "Quvvatlagich va kabellar",
+      "screen-protectors": "Himoya oynalari",
+      "power-banks": "Power Banklar",
+      "audio": "Audio va adapterlar"
+    },
+    "colors": {
+      "obsidian": "Qora",
+      "indigo": "Indigo",
+      "hibiscus": "Pushti",
+      "titanium": "Titan",
+      "frost": "Shaffof",
+      "alpine": "Yashil"
+    },
+    "badges": {
+      "bestseller": "Xit",
+      "new": "Yangi",
+      "sale": "Chegirma",
+      "magsafe": "MagSafe"
+    },
+    "addToCart": "Savatchaga",
+    "addedToCart": "Qo'shildi!",
+    "outOfStock": "Mavjud emas",
+    "reviews": "({count})",
+    "emptyTitle": "Mos aksessuarlar topilmadi",
+    "emptySubtitle": "Narx oralig'ini o'zgartiring yoki faol filtrlarni tozalang.",
+    "activeFilters": "Faol filtrlar:"
+  },
+  "product": {
+    "backToShop": "Katalogga qaytish",
+    "selectModel": "Mos qurilma modeli",
+    "selectColor": "Rang va qoplama",
+    "quantity": "Miqdor",
+    "inStock": "Mavjud ({count} dona)",
+    "lowStock": "Kam qoldi — atigi {count} dona",
+    "outOfStock": "Mavjud emas",
+    "addToCart": "Savatchaga qo'shish",
+    "addedToCart": "Savatchaga qo'shildi",
+    "galleryViews": {
+      "studio": "Studiya ko'rinishi",
+      "detail": "Material tafsiloti",
+      "profile": "Yon ko'rinish",
+      "box": "Quti ichidagilar"
+    },
+    "accordions": {
+      "specsTitle": "Texnik xususiyatlar",
+      "compatTitle": "Qurilmalar mosligi",
+      "warrantyTitle": "Kafolat va qaytarish",
+      "warrantyBody": "VoltFix 12 oylik aksessuar almashtirish kafolati va 14 kunlik oson qaytarish.",
+      "compatNote": "Portlar, tugmalar va MagSafe halqasi uchun aniq moslashtirilgan modellar:",
+      "specMaterial": "Material",
+      "specMaterialVal": "Aviatsiya polimeri / Anodlangan qotishma",
+      "specWeight": "Og'irligi",
+      "specWeightVal": "34 g",
+      "specCert": "Sertifikat",
+      "specCertVal": "CE, FCC, RoHS va Qi2 Ready"
+    },
+    "bundle": {
+      "title": "Ko'pincha birga sotib olinadi",
+      "subtitle": "To'plam sifatida xarid qiling va 10% tejang",
+      "bundleTotal": "To'plam narxi",
+      "saveLabel": "{amount} tejaysiz",
+      "addBundle": "To'plamni savatchaga qo'shish",
+      "bundleAdded": "To'plam qo'shildi!"
+    }
+  },
+  "cart": {
+    "title": "Savatcha",
+    "itemCount": "{count, plural, =0 {0 ta mahsulot} =1 {1 ta mahsulot} other {# ta mahsulot}}",
+    "emptyTitle": "Savatchangiz bo'sh",
+    "emptySubtitle": "MagSafe g'iloflari, GaN quvvatlagichlar va himoya oynalarini ko'ring.",
+    "browseShop": "Katalogga o'tish",
+    "freeShippingRemaining": "BEPUL tezkor yetkazib berish uchun yana {amount} qo'shing",
+    "freeShippingUnlocked": "Siz BEPUL tezkor yetkazib berishga ega bo'ldingiz!",
+    "subtotal": "Jami",
+    "shipping": "Tezkor yetkazib berish",
+    "shippingFree": "BEPUL",
+    "shippingCalculated": "Rasmiylashtirishda",
+    "checkout": "Buyurtmani rasmiylashtirish",
+    "checkoutNotice": "Demo buyurtma tasdiqlandi — buyurtma tayyor!",
+    "clearCart": "Savatchani tozalash",
+    "removeItem": "Mahsulotni o'chirish",
+    "decreaseQty": "Miqdorni kamaytirish",
+    "increaseQty": "Miqdorni oshirish"
+  },
+  "repair": {
+    "title": "Ta'mirlashga yozilish",
+    "subtitle": "Qurilmangizni tanlang, muammoni belgilang va 60 soniyada tezkor ta'mirlash vaqtini band qiling.",
+    "steps": {
+      "1": "Qurilma",
+      "2": "Diagnostika",
+      "3": "Xizmat turi",
+      "4": "Jadval",
+      "5": "Ma'lumotlar"
+    },
+    "step1Title": "1. Brend va modelni tanlang",
+    "step1Subtitle": "Aniq ehtiyot qismlar narxini ko'rish uchun smartfon modelini tanlang.",
+    "step2Title": "2. Nimani ta'mirlash kerak?",
+    "step2Subtitle": "Bir yoki bir nechta xizmatni tanlang. Boshlang'ich diagnostika bepul.",
+    "step3Title": "3. Xizmat ko'rsatish usulini tanlang",
+    "step3Subtitle": "Studiyamizga keling, kuryer orqali yuboring yoki ustani manzilingizga chaqiring.",
+    "step4Title": "4. Sana va vaqtni tanlang",
+    "step4Subtitle": "Jonli ustaxona jadvali. Ko'pgina ta'mirlar 1 soat ichida yakunlanadi.",
+    "step5Title": "5. Mijoz ma'lumotlari",
+    "step5Subtitle": "Jonli ta'mirlash kuzatuv havolasi va chek SMS hamda email orqali yuboriladi.",
+    "minutes": "~{min} daq",
+    "free": "BEPUL",
+    "modes": {
+      "drop-off": {
+        "title": "Studiyaga topshirish",
+        "desc": "Qurilmani Tech Plaza studiyasiga olib keling. 45 daqiqalik tezkor ta'mir.",
+        "eta": "Shu kuni • Tezkor"
+      },
+      "mail-in": {
+        "title": "Sug'urtalangan kuryer",
+        "desc": "Bepul himoyalangan qutida kuryer olib ketadi va qaytarib olib keladi.",
+        "eta": "2–3 ish kuni"
+      },
+      "on-site": {
+        "title": "Manzilga usta chaqirish",
+        "desc": "Sertifikatlangan usta uy yoki ofisingizga mobil jihozlar bilan keladi.",
+        "eta": "Shu kuni yetib borish"
+      }
+    },
+    "selectDate": "Sanani tanlang",
+    "selectSlot": "Bo'sh vaqtlar",
+    "slotBooked": "Band",
+    "form": {
+      "fullName": "To'liq ism",
+      "fullNamePlaceholder": "Aziz Karimov",
+      "phone": "Telefon raqam",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "email": "Email manzil",
+      "emailPlaceholder": "aziz@example.com",
+      "address": "Manzil",
+      "addressPlaceholder": "Ko'cha, bino, xonadon / ofis",
+      "notes": "Qo'shimcha izoh (ixtiyoriy)",
+      "notesPlaceholder": "Nosozlik tafsilotlari yoki test uchun izohlar",
+      "acceptTerms": "VoltFix ustalariga diagnostika o'tkazishga ruxsat beraman va 90 kunlik kafolat shartlariga roziman.",
+      "submit": "Buyurtmani tasdiqlash"
+    },
+    "validation": {
+      "nameMin": "Iltimos, to'liq ismingizni kiriting (kamida 2 ta belgi).",
+      "phoneMin": "Iltimos, to'g'ri telefon raqamini kiriting (kamida 7 ta raqam).",
+      "emailInvalid": "Iltimos, to'g'ri email manzilini kiriting.",
+      "addressRequired": "Kuryer yoki usta chaqirish uchun manzil kiritish shart.",
+      "termsRequired": "Davom etish uchun diagnostika va kafolat shartlariga rozilik bildiring."
+    },
+    "summary": {
+      "title": "Taxminiy hisob-kitob",
+      "device": "Qurilma",
+      "notSelected": "Tanlanmagan",
+      "issues": "Tanlangan xizmatlar",
+      "mode": "Xizmat turi",
+      "schedule": "Uchrashuv vaqti",
+      "partsLabor": "Qismlar va xizmat",
+      "serviceFee": "Qo'shimcha to'lov",
+      "estimatedTotal": "Taxminiy jami",
+      "turnaround": "Taxminiy vaqt",
+      "warrantyBadge": "90 kunlik VoltFix kafolati kiritilgan"
+    },
+    "nav": {
+      "back": "Orqaga",
+      "continue": "Davom etish"
+    },
+    "confirmation": {
+      "badge": "Buyurtma tasdiqlandi",
+      "title": "Ta'mirlash vaqtingiz band qilindi!",
+      "subtitle": "Qabulda buyurtma raqamini ko'rsating yoki jonli holatni kuzatish uchun foydalaning.",
+      "referenceLabel": "Buyurtma raqami",
+      "trackCta": "Ta'mirni kuzatish",
+      "bookAnother": "Boshqa qurilma yozish"
+    }
+  },
+  "trackRepair": {
+    "title": "Jonli ta'mirlash kuzatuvi",
+    "subtitle": "Real vaqtda usta jarayoni, izohlar va kafolatni ko'rish uchun VoltFix raqamini kiriting.",
+    "searchPlaceholder": "Raqamni kiriting (masalan VF-849201)",
+    "lookupButton": "Tekshirish",
+    "sampleTickets": "Namuna buyurtmalar:",
+    "notFoundTitle": "Buyurtma topilmadi",
+    "notFoundSubtitle": "Buyurtma raqamini tekshiring (masalan VF-849201) yoki studiyamizga murojaat qiling.",
+    "stages": {
+      "received": "Qabul qilindi",
+      "diagnosing": "Diagnostika",
+      "repairing": "Ta'mirlash",
+      "qa-testing": "Sifat nazorati",
+      "ready": "Tayyor"
+    },
+    "deviceLabel": "Qurilma va xizmat",
+    "technicianLabel": "Mas'ul usta",
+    "etaLabel": "Taxminiy tayyor vaqt",
+    "totalLabel": "Ta'mir narxi",
+    "notesTitle": "Usta qaydlari",
+    "downloadWarranty": "90 kunlik kafolatni yuklab olish",
+    "warrantyDownloaded": "Kafolat sertifikati yuklab olindi!"
+  },
+  "account": {
+    "title": "Shaxsiy kabinet",
+    "subtitle": "Aksessuar buyurtmalari, faol ta'mirlar va saqlangan qurilmalaringizni boshqaring.",
+    "signedInAs": "Kirilgan profil",
+    "signOut": "Chiqish",
+    "signInTitle": "VoltFix kabinetiga kirish",
+    "signInSubtitle": "Buyurtmalar tarixi, jonli ta'mir holati va Mening garajim bo'limiga kiring.",
+    "signInButton": "Demo mijoz sifatida kirish",
+    "tabs": {
+      "orders": "Buyurtmalar tarixi",
+      "tickets": "Faol ta'mirlar",
+      "garage": "Mening garajim"
+    },
+    "orderStatus": {
+      "delivered": "Yetkazildi",
+      "shipped": "Yo'lda",
+      "processing": "Jarayonda"
+    },
+    "itemsCount": "{count, plural, =1 {1 ta mahsulot} other {# ta mahsulot}}",
+    "trackLive": "Jonli kuzatish",
+    "imeiLabel": "IMEI oxiri: •••• {last4}",
+    "batteryHealth": "Batareya holati: {percent}%",
+    "warrantyActive": "90 kunlik kafolat faol",
+    "warrantyExpired": "Standart holat",
+    "bookRepair": "Ta'mirga yozilish"
+  },
+  "admin": {
+    "brandRole": "Studiya boshqaruvi",
+    "roleManager": "Menejer",
+    "roleTech": "Bosh usta",
+    "switchRole": "Rolni almashtirish",
+    "lockSession": "Qulflash",
+    "unlockTitle": "Admin kirishi cheklangan",
+    "unlockSubtitle": "CRM va ombor paneliga kirish uchun ruxsat etilgan rolni tanlang.",
+    "unlockManager": "Studiya menejeri sifatida kirish",
+    "unlockTech": "Bosh usta sifatida kirish",
+    "backToStore": "Do'konga qaytish",
+    "nav": {
+      "crm": "CRM Ta'mirlash doskasi",
+      "inventory": "Ombor va Kassa (POS)"
+    },
+    "crmTitle": "CRM Ta'mirlash Kanban doskasi",
+    "crmSubtitle": "Kartalarni bosqichlar bo'ylab sudrang yoki izoh qo'shish va mijozga xabar yuborish uchun bosing.",
+    "kpis": {
+      "revenue": "Bugungi tushum",
+      "activeRepairs": "Jarayondagi ta'mirlar",
+      "pendingApprovals": "Tasdiq kutmoqda",
+      "lowStock": "Kam qolgan qismlar"
+    },
+    "stages": {
+      "new-inquiries": "Yangi so'rovlar",
+      "diagnosing": "Diagnostika",
+      "waiting-parts": "Qism kutilmoqda",
+      "ready-pickup": "Olib ketishga tayyor",
+      "completed": "Yakunlandi"
+    },
+    "urgent": "Shoshilinch",
+    "dueLabel": "Muddat",
+    "techLabel": "Usta",
+    "moveStage": "Bosqichga o'tkazish",
+    "modal": {
+      "customer": "Mijoz",
+      "device": "Qurilma va xizmat",
+      "stageLabel": "Joriy bosqich",
+      "internalNotes": "Ichki usta qaydlari",
+      "notePlaceholder": "Kuzatuv yoki qism seriyasini kiriting...",
+      "addNote": "Qo'shish",
+      "notifyCustomer": "Mijozga SMS / Email yuborish",
+      "notifiedSuccess": "Mijozga {time} da xabar yuborildi"
+    }
+  },
+  "inventory": {
+    "title": "Ombor va Kassa (POS)",
+    "subtitle": "Chakana aksessuarlar va ta'mirlash ehtiyot qismlari qoldig'ini boshqarish hamda tezkor kassa savdosi.",
+    "tabs": {
+      "table": "Ombor jadvali",
+      "pos": "Tezkor kassa (POS)"
+    },
+    "filters": {
+      "all": "Barchasi",
+      "retail": "Aksessuarlar",
+      "spare-part": "Ehtiyot qismlar"
+    },
+    "searchPlaceholder": "SKU yoki nomi bo'yicha qidirish...",
+    "bulkUpdate": "Narxlarni yangilash ({count})",
+    "exportCsv": "CSV eksport",
+    "columns": {
+      "sku": "SKU",
+      "name": "Nomi",
+      "type": "Toifa",
+      "stock": "Zaxira holati",
+      "price": "Narxi"
+    },
+    "unitsLeft": "{count} dona",
+    "bulkModal": {
+      "title": "Ommaviy narx yangilash",
+      "subtitle": "Tanlangan {count} ta mahsulot narxiga foizli o'zgartirish kiriting.",
+      "percentLabel": "Foiz o'zgarishi (%)",
+      "apply": "Narxlarni qo'llash"
+    },
+    "pos": {
+      "catalogTitle": "Tezkor kassa katalogi",
+      "receiptTitle": "Kassa cheki",
+      "emptyReceipt": "Sotuvni boshlash uchun chapdagi mavjud mahsulotlardan birini bosing.",
+      "paymentMethod": "To'lov usuli",
+      "card": "Karta / Terminal",
+      "cash": "Naqd pul",
+      "total": "Jami to'lov",
+      "completeSale": "Sotuvni yakunlash",
+      "saleCompleted": "Chek #{receiptId} yakunlandi va ombor yangilandi!"
+    }
+  },
+  "seo": {
+    "title": "VoltFix — Smartfon ta'mirlash va aksessuarlar studiyasi",
+    "description": "90 kunlik kafolatli aniq smartfon ta'mirlash, OEM ehtiyot qismlar va MagSafe aksessuarlari."
+  }
+}

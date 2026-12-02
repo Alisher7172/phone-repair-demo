@@ -1,0 +1,417 @@
+{
+  "common": {
+    "brandName": "VoltFix",
+    "brandTagline": "Phone Studio & Express Repair",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "language": "Language",
+    "cart": "Cart",
+    "itemsInCart": "{count, plural, =0 {0 items in cart} =1 {1 item in cart} other {# items in cart}}",
+    "account": "Account",
+    "comingSoon": "Coming in next phase"
+  },
+  "nav": {
+    "home": "Home",
+    "shop": "Shop Accessories",
+    "repair": "Book Repair",
+    "trackRepair": "Track Repair",
+    "account": "My Account",
+    "admin": "Admin CRM",
+    "bookNow": "Book Repair"
+  },
+  "locale": {
+    "en": "EN",
+    "ru": "RU",
+    "uz": "UZ",
+    "enFull": "English",
+    "ruFull": "Русский",
+    "uzFull": "O'zbekcha"
+  },
+  "footer": {
+    "description": "Precision smartphone repair, genuine replacement parts, and curated MagSafe & protective accessories.",
+    "shopTitle": "Shop",
+    "shopLinks": {
+      "cases": "Protective Cases",
+      "chargers": "GaN Chargers & Cables",
+      "screenProtectors": "Tempered Glass",
+      "audio": "Audio & MagSafe"
+    },
+    "repairTitle": "Repair Services",
+    "repairLinks": {
+      "book": "Book a Repair",
+      "track": "Track Repair Status",
+      "warranty": "90-Day Warranty",
+      "diagnostics": "Free Diagnostics"
+    },
+    "supportTitle": "Support & Studio",
+    "address": "142 Amir Temur Ave, Tech Plaza, Suite 2B",
+    "hours": "Mon – Sat: 09:00 – 20:00",
+    "phone": "+998 (71) 200-44-55",
+    "copyright": "© {year} VoltFix Studio. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "home": {
+    "badge": "Express Same-Day Repair & Curated Gear",
+    "heroTitle": "Precision Phone Repair & Modern Accessories",
+    "heroSubtitle": "Certified technicians, OEM-grade components with a 90-day warranty, and hand-picked MagSafe cases, GaN chargers, and screen protection.",
+    "ctaShop": "Browse Accessories",
+    "ctaRepair": "Book a Repair",
+    "ctaTrack": "Track Existing Ticket",
+    "trust": {
+      "warrantyTitle": "90-Day Repair Warranty",
+      "warrantyDesc": "Every screen, battery, and board repair is backed by our no-hassle coverage.",
+      "speedTitle": "45-Min Express Turnaround",
+      "speedDesc": "Most display and battery replacements are completed while you wait.",
+      "partsTitle": "OEM-Grade Components",
+      "partsDesc": "Serialized, factory-tested parts and authentic protective accessories."
+    },
+    "quickActions": {
+      "title": "What do you need today?",
+      "subtitle": "Jump straight into our accessories catalog, interactive repair wizard, or live ticket tracker.",
+      "shopCardTitle": "Accessories Store",
+      "shopCardDesc": "Filter by iPhone, Samsung, or Pixel model for cases, chargers, and tempered glass.",
+      "repairCardTitle": "Repair Booking Wizard",
+      "repairCardDesc": "Pick your device, diagnose the issue, see instant pricing, and reserve a slot.",
+      "trackCardTitle": "Live Repair Tracker",
+      "trackCardDesc": "Check real-time bench progress from diagnostics to QA testing and pickup."
+    }
+  },
+  "shop": {
+    "title": "Accessories Catalog",
+    "subtitle": "Precision-fitted protection, GaN fast chargers, and MagSafe essentials.",
+    "resultsCount": "{count, plural, =0 {0 products} =1 {1 product} other {# products}}",
+    "filtersButton": "Filters",
+    "showFilters": "Show Filters",
+    "hideFilters": "Hide Filters",
+    "filterTitle": "Refine Selection",
+    "clearAll": "Clear All",
+    "deviceSection": "Device Brand & Model",
+    "categorySection": "Category",
+    "colorSection": "Color Finish",
+    "priceSection": "Max Price",
+    "upToPrice": "Up to ${price}",
+    "inStockOnly": "In Stock Only",
+    "sortLabel": "Sort by",
+    "sortOptions": {
+      "featured": "Featured",
+      "price-asc": "Price: Low to High",
+      "price-desc": "Price: High to Low",
+      "rating": "Top Rated",
+      "newest": "Newest"
+    },
+    "categories": {
+      "cases": "Protective Cases",
+      "chargers": "Chargers & Cables",
+      "screen-protectors": "Screen Protectors",
+      "power-banks": "Power Banks",
+      "audio": "Audio & Adapters"
+    },
+    "colors": {
+      "obsidian": "Obsidian",
+      "indigo": "Electric Indigo",
+      "hibiscus": "Hibiscus Pink",
+      "titanium": "Titanium",
+      "frost": "Frost Clear",
+      "alpine": "Alpine Green"
+    },
+    "badges": {
+      "bestseller": "Bestseller",
+      "new": "New",
+      "sale": "Sale",
+      "magsafe": "MagSafe"
+    },
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added!",
+    "outOfStock": "Out of Stock",
+    "reviews": "({count})",
+    "emptyTitle": "No matching accessories found",
+    "emptySubtitle": "Try adjusting your price range or clearing some active filters.",
+    "activeFilters": "Active filters:"
+  },
+  "product": {
+    "backToShop": "Back to Shop",
+    "selectModel": "Compatible Device Model",
+    "selectColor": "Color Finish",
+    "quantity": "Quantity",
+    "inStock": "In Stock ({count} available)",
+    "lowStock": "Low Stock — only {count} left",
+    "outOfStock": "Out of Stock",
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added to Cart",
+    "galleryViews": {
+      "studio": "Studio View",
+      "detail": "Material Detail",
+      "profile": "Side Profile",
+      "box": "In the Box"
+    },
+    "accordions": {
+      "specsTitle": "Technical Specifications",
+      "compatTitle": "Device Compatibility",
+      "warrantyTitle": "Warranty & Returns",
+      "warrantyBody": "Covered by VoltFix 12-month accessory replacement warranty and 14-day hassle-free studio returns.",
+      "compatNote": "Precision engineered for exact port, button, and MagSafe coil alignment on:",
+      "specMaterial": "Material",
+      "specMaterialVal": "Aerospace Polymer / Anodized Alloy",
+      "specWeight": "Weight",
+      "specWeightVal": "34 g",
+      "specCert": "Certification",
+      "specCertVal": "CE, FCC, RoHS & Qi2 Ready"
+    },
+    "bundle": {
+      "title": "Frequently Bought Together",
+      "subtitle": "Save 10% when bundling these studio favorites",
+      "bundleTotal": "Bundle Total",
+      "saveLabel": "Save {amount}",
+      "addBundle": "Add Bundle to Cart",
+      "bundleAdded": "Bundle Added!"
+    }
+  },
+  "cart": {
+    "title": "Your Cart",
+    "itemCount": "{count, plural, =0 {0 items} =1 {1 item} other {# items}}",
+    "emptyTitle": "Your cart is empty",
+    "emptySubtitle": "Explore MagSafe cases, GaN chargers, and sapphire screen protection.",
+    "browseShop": "Browse Accessories",
+    "freeShippingRemaining": "Add {amount} more for FREE express shipping",
+    "freeShippingUnlocked": "You unlocked FREE express shipping!",
+    "subtotal": "Subtotal",
+    "shipping": "Express Shipping",
+    "shippingFree": "FREE",
+    "shippingCalculated": "Calculated at checkout",
+    "checkout": "Proceed to Checkout",
+    "checkoutNotice": "Demo checkout confirmed — your order summary is ready!",
+    "clearCart": "Clear Cart",
+    "removeItem": "Remove item",
+    "decreaseQty": "Decrease quantity",
+    "increaseQty": "Increase quantity"
+  },
+  "repair": {
+    "title": "Interactive Repair Booking",
+    "subtitle": "Select your device, choose the issue, and reserve your express repair slot in under 60 seconds.",
+    "steps": {
+      "1": "Device",
+      "2": "Diagnostics",
+      "3": "Fulfillment",
+      "4": "Schedule",
+      "5": "Details"
+    },
+    "step1Title": "1. Select Device Brand & Model",
+    "step1Subtitle": "Choose your smartphone brand and exact model for accurate OEM parts pricing.",
+    "step2Title": "2. What needs fixing?",
+    "step2Subtitle": "Select one or more issues. Every repair includes free pre-service diagnostics.",
+    "step3Title": "3. Choose Service Mode",
+    "step3Subtitle": "Drop by our studio, ship via insured courier, or book an on-site technician.",
+    "step4Title": "4. Pick Date & Time Slot",
+    "step4Subtitle": "Live studio bench availability. Most repairs finish within the hour.",
+    "step5Title": "5. Customer Intake Details",
+    "step5Subtitle": "We will send your live repair tracker link and intake receipt via SMS and email.",
+    "minutes": "~{min} min",
+    "free": "FREE",
+    "modes": {
+      "drop-off": {
+        "title": "Store Drop-off",
+        "desc": "Bring your device to our Tech Plaza studio. Express 45-min turnaround while you wait.",
+        "eta": "Same-day • Express"
+      },
+      "mail-in": {
+        "title": "Insured Mail-In",
+        "desc": "Free prepaid courier pickup & return box with end-to-end tracking.",
+        "eta": "2–3 business days"
+      },
+      "on-site": {
+        "title": "On-Site Tech Visit",
+        "desc": "Certified technician arrives at your home or office with a mobile bench.",
+        "eta": "Same-day dispatch"
+      }
+    },
+    "selectDate": "Select Date",
+    "selectSlot": "Available Time Slots",
+    "slotBooked": "Full",
+    "form": {
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Alex Mercer",
+      "phone": "Phone Number",
+      "phonePlaceholder": "+998 90 123 45 67",
+      "email": "Email Address",
+      "emailPlaceholder": "alex@example.com",
+      "address": "Pickup / Visit Address",
+      "addressPlaceholder": "Street, building, apartment / office",
+      "notes": "Device Notes (Optional)",
+      "notesPlaceholder": "Passcode instructions, intermittent symptoms, etc.",
+      "acceptTerms": "I authorize VoltFix technicians to run pre-repair diagnostics and agree to the 90-day warranty terms.",
+      "submit": "Confirm Repair Booking"
+    },
+    "validation": {
+      "nameMin": "Please enter your full name (at least 2 characters).",
+      "phoneMin": "Please enter a valid phone number (at least 7 digits).",
+      "emailInvalid": "Please enter a valid email address.",
+      "addressRequired": "Address is required for mail-in or on-site service.",
+      "termsRequired": "Please accept the diagnostic & warranty terms to continue."
+    },
+    "summary": {
+      "title": "Repair Estimate Summary",
+      "device": "Device",
+      "notSelected": "Not selected",
+      "issues": "Selected Issues",
+      "mode": "Service Mode",
+      "schedule": "Appointment",
+      "partsLabor": "Parts & Labor",
+      "serviceFee": "Service Fee",
+      "estimatedTotal": "Estimated Total",
+      "turnaround": "Est. Turnaround",
+      "warrantyBadge": "90-Day VoltFix Warranty Included"
+    },
+    "nav": {
+      "back": "Back",
+      "continue": "Continue"
+    },
+    "confirmation": {
+      "badge": "Booking Confirmed",
+      "title": "Your repair slot is reserved!",
+      "subtitle": "Present your reference code at check-in or use it to follow live bench progress.",
+      "referenceLabel": "Booking Reference",
+      "trackCta": "Track This Repair",
+      "bookAnother": "Book Another Device"
+    }
+  },
+  "trackRepair": {
+    "title": "Live Repair Tracker",
+    "subtitle": "Enter your VoltFix ticket ID to view real-time bench progress, technician notes, and warranty coverage.",
+    "searchPlaceholder": "Enter ticket ID (e.g. VF-849201)",
+    "lookupButton": "Track Ticket",
+    "sampleTickets": "Try sample tickets:",
+    "notFoundTitle": "Ticket not found",
+    "notFoundSubtitle": "Check your ticket reference (e.g. VF-849201) or contact our studio desk.",
+    "stages": {
+      "received": "Received",
+      "diagnosing": "Diagnosing",
+      "repairing": "Repairing",
+      "qa-testing": "QA Testing",
+      "ready": "Ready"
+    },
+    "deviceLabel": "Device & Service",
+    "technicianLabel": "Assigned Technician",
+    "etaLabel": "Est. Completion",
+    "totalLabel": "Repair Total",
+    "notesTitle": "Technician Bench Notes",
+    "downloadWarranty": "Download 90-Day Warranty",
+    "warrantyDownloaded": "Warranty certificate downloaded!"
+  },
+  "account": {
+    "title": "Customer Portal",
+    "subtitle": "Manage your accessory orders, active repair tickets, and registered devices.",
+    "signedInAs": "Signed in as",
+    "signOut": "Sign Out",
+    "signInTitle": "Sign in to VoltFix Portal",
+    "signInSubtitle": "Access your order history, live repair tickets, and saved My Garage devices.",
+    "signInButton": "Sign in as Demo Customer",
+    "tabs": {
+      "orders": "Order History",
+      "tickets": "Active Repairs",
+      "garage": "My Garage"
+    },
+    "orderStatus": {
+      "delivered": "Delivered",
+      "shipped": "Shipped",
+      "processing": "Processing"
+    },
+    "itemsCount": "{count, plural, =1 {1 item} other {# items}}",
+    "trackLive": "Track Live",
+    "imeiLabel": "IMEI ending in •••• {last4}",
+    "batteryHealth": "Battery Health: {percent}%",
+    "warrantyActive": "90-Day Warranty Active",
+    "warrantyExpired": "Standard Coverage",
+    "bookRepair": "Book Repair"
+  },
+  "admin": {
+    "brandRole": "Studio Operations",
+    "roleManager": "Manager",
+    "roleTech": "Lead Technician",
+    "switchRole": "Switch Role",
+    "lockSession": "Lock Admin",
+    "unlockTitle": "Admin Access Restricted",
+    "unlockSubtitle": "Select an authorized studio role to access the CRM & Inventory workspace.",
+    "unlockManager": "Sign in as Studio Manager",
+    "unlockTech": "Sign in as Lead Technician",
+    "backToStore": "Back to Storefront",
+    "nav": {
+      "crm": "CRM Repair Board",
+      "inventory": "Inventory & POS"
+    },
+    "crmTitle": "CRM Repair Kanban Board",
+    "crmSubtitle": "Drag and drop tickets across repair stages or click any card to log notes and notify customers.",
+    "kpis": {
+      "revenue": "Today's Revenue",
+      "activeRepairs": "Active In-Shop Repairs",
+      "pendingApprovals": "Pending Approvals",
+      "lowStock": "Low Stock Alerts"
+    },
+    "stages": {
+      "new-inquiries": "New Inquiries",
+      "diagnosing": "Diagnosing",
+      "waiting-parts": "Waiting for Parts",
+      "ready-pickup": "Ready for Pickup",
+      "completed": "Completed"
+    },
+    "urgent": "Urgent",
+    "dueLabel": "Due",
+    "techLabel": "Tech",
+    "moveStage": "Move to stage",
+    "modal": {
+      "customer": "Customer",
+      "device": "Device & Issue",
+      "stageLabel": "Current Stage",
+      "internalNotes": "Internal Technician Notes",
+      "notePlaceholder": "Add bench observation or part serial...",
+      "addNote": "Add Note",
+      "notifyCustomer": "Send SMS / Email Update",
+      "notifiedSuccess": "Customer notified at {time}"
+    }
+  },
+  "inventory": {
+    "title": "Inventory & Walk-in POS",
+    "subtitle": "Manage retail accessories and repair spare parts stock levels, pricing, and quick counter checkout.",
+    "tabs": {
+      "table": "Inventory Table",
+      "pos": "Walk-in Counter POS"
+    },
+    "filters": {
+      "all": "All Items",
+      "retail": "Retail Accessories",
+      "spare-part": "Repair Spare Parts"
+    },
+    "searchPlaceholder": "Search by SKU or item name...",
+    "bulkUpdate": "Bulk Price Update ({count})",
+    "exportCsv": "Export CSV",
+    "columns": {
+      "sku": "SKU",
+      "name": "Item",
+      "type": "Classification",
+      "stock": "Stock Health",
+      "price": "Unit Price"
+    },
+    "unitsLeft": "{count} units",
+    "bulkModal": {
+      "title": "Bulk Price Adjustment",
+      "subtitle": "Apply a percentage adjustment to {count} selected inventory items.",
+      "percentLabel": "Adjustment Percentage (%)",
+      "apply": "Apply Price Update"
+    },
+    "pos": {
+      "catalogTitle": "Quick Counter Catalog",
+      "receiptTitle": "Counter Sale Receipt",
+      "emptyReceipt": "Tap any in-stock item on the left to start a walk-in checkout.",
+      "paymentMethod": "Payment Method",
+      "card": "Card / Terminal",
+      "cash": "Cash",
+      "total": "Total Due",
+      "completeSale": "Complete Counter Sale",
+      "saleCompleted": "Sale #{receiptId} completed & stock updated!"
+    }
+  },
+  "seo": {
+    "title": "VoltFix — Phone Accessories & Express Repair Studio",
+    "description": "Precision smartphone repair with a 90-day warranty and curated MagSafe cases, GaN chargers, and screen protection."
+  }
+}
